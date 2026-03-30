@@ -1,0 +1,12 @@
+{
+  "resource": "business-plan",
+  "endpoint": "POST /api/protected/business-plans",
+  "backendSource": "SmartSaaS API (plugin-redoc-0.yaml)",
+  "createScript": "scripts/create-business-plan.sh",
+  "fields": {
+    "title": { "type": "string", "required": false, "notes": "Plan title" },
+    "description": { "type": "string", "required": false, "notes": "Plan description" },
+    "sections": { "type": "object", "required": false, "notes": "Plan sections; backend may define structure" }
+  },
+  "notes": "API accepts arbitrary object. Use get-schema.sh business-plan before create; backend may expect additional fields. Permissions: business_plans:read, business_plans:write."
+}

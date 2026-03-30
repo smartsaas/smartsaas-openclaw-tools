@@ -1,0 +1,16 @@
+{
+  "skills": {
+    "load": {
+      "extraDirs": ["/path/to/smartsaas-openclaw-tools/skills"]
+    },
+    "entries": {
+      "smartsaas": {
+        "enabled": true,
+        "env": {
+          "SMARTSAAS_BASE_URL": "https://your-smartsaas-api.example.com",
+          "SMARTSAAS_API_KEY": "your-api-key-from-smartsaas-apiscreen"
+        }
+      }
+    }
+  }
+}
